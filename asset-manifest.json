@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/generate-wordcloud/static/css/main.1dfa595e.css",
+    "main.js": "/generate-wordcloud/static/js/main.d0e0cca5.js",
+    "static/js/453.f51db76f.chunk.js": "/generate-wordcloud/static/js/453.f51db76f.chunk.js",
+    "index.html": "/generate-wordcloud/index.html",
+    "main.1dfa595e.css.map": "/generate-wordcloud/static/css/main.1dfa595e.css.map",
+    "main.d0e0cca5.js.map": "/generate-wordcloud/static/js/main.d0e0cca5.js.map",
+    "453.f51db76f.chunk.js.map": "/generate-wordcloud/static/js/453.f51db76f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1dfa595e.css",
+    "static/js/main.d0e0cca5.js"
+  ]
+}
